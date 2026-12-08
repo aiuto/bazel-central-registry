@@ -12,7 +12,9 @@
         "github:libcpr/cpr"
     ],
     "versions": [
-        "1.12.0"
+        "1.12.0",
+        "1.14.1",
+        "1.14.2"
     ],
     "yanked_versions": {}
 }
